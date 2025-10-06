@@ -1,5 +1,6 @@
 const dotenv = require('dotenv').config();
 require('isomorphic-fetch');
+
 const compression = require('compression');
 const express = require('express');
 const app = express();
